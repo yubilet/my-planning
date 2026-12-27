@@ -17,6 +17,10 @@ Planificador personal para 2027: una app web instalable, en español, para organ
 
 No hay cuentas ni servidor. Lo que escribes y la foto se quedan en tu navegador y en tu dispositivo; la foto de la muñequita no se sube a ningún sitio. Si borras los datos del navegador se pierden, así que guarda una copia de vez en cuando.
 
+## Manual de uso
+
+Mira el [manual con capturas](MANUAL.md).
+
 ## Instalar
 
 Abre la página en Chrome o Edge y elige **Instalar app** (en el teléfono, **Agregar a pantalla de inicio**). Después de la primera visita también funciona sin internet.
